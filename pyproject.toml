@@ -32,7 +32,7 @@ easymiv = "easymiv:main"
 
 [dependency-groups]
 lint = [
-    "ruff==0.17.4",
+    "ruff==0.17.6",
 ]
 test = [
     "pytest==9.2.0",
